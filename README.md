@@ -189,13 +189,19 @@ python -m venv venv
 
 #### 3. Activate the Virtual Environment
 
-**For Windows:**
+**Windows (PowerShell)**
 
-```bash
-venv\Scripts\activate
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
-**For macOS/Linux:**
+**Windows (Command Prompt)**
+
+```bat
+venv\Scripts\activate.bat
+```
+
+**macOS or Linux (Bash or Zsh)**
 
 ```bash
 source venv/bin/activate
